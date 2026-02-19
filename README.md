@@ -10,9 +10,7 @@
 ---
 
 👩‍💻 **About Me** ✨ CSE-AI Student @ MAIT Delhi | SDE & Generative AI  
-🏆 Finalist – SIH 2024 | VIHAAN 7.0 | WIEHACK 5.0  
-🌊 Built AR/VR + Metaverse projects that actually ship  
-🤖 Ask me about **Gen AI, Prompt Engineering, Unity, MERN**  
+🏆 Finalist – SIH 2024 | VIHAAN 7.0 | WIEHACK 5.0   
 📫 Reach me at **bhavyanandwani2908@gmail.com**  
 ⚡ Fun fact: I mix **code + creativity** to build immersive worlds  
 
@@ -40,15 +38,6 @@ Tools:&nbsp;
 ![Unity](https://img.shields.io/badge/Unity-000000?style=flat&logo=unity&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VSCode-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
-
----
-
-📊 **GitHub Analytics**
-
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight" />
-  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight" />
-</p>
 
 ---
 
